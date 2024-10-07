@@ -13,7 +13,7 @@
 
 <details><summary>労務</summary>
 
-- [健康診断]()
+- [健康診断](https://github.com/Reigle-wiki/wiki/wiki/%E5%8A%B4%E5%8B%99-%E5%81%A5%E5%BA%B7%E8%A8%BA%E6%96%AD)
 - [社宅]()
 - [育児休暇]()
 
