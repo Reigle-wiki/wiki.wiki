@@ -4,15 +4,18 @@
 https://s2.ta.kingoftime.jp/admin
 
 ログイン後に、有給を取得したい日の横のハンバーガーメニューを押下する。
-![image][スクリーンショット 2022-12-01 9.43.06.png]
+<img width="309" alt="スクリーンショット 2022-12-01 9 43 06 (1)" src="https://github.com/user-attachments/assets/26e843c9-5f28-44a5-a5da-20c56ae13afc">
+
 
 「`スケジュール申請`」を押下する。
-![image][スクリーンショット 2022-12-01 9.43.31.png]
+<img width="130" alt="スクリーンショット 2022-12-01 9 43 31 (1)" src="https://github.com/user-attachments/assets/63b64c10-952f-4c19-bb47-647b1ddbdbcf">
+
 
 「`休暇区分`」を添付の通り記載して、申請を行う。
 種別：有給
 取得単位：全日休暇
-![image][スクリーンショット 2022-12-01 9.43.47.png]
+<img width="624" alt="スクリーンショット 2022-12-01 9 43 47 (1)" src="https://github.com/user-attachments/assets/456901dc-d996-4fab-932d-3bc4a87017f1">
+
 
 # 有給取得ルール
 
