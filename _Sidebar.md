@@ -7,7 +7,7 @@
 
 <details><summary>Slack</summary>
 
-- [運用ガイドライン]()
+- [運用ガイドライン](https://github.com/Reigle-wiki/wiki/wiki/Slack%E9%81%8B%E7%94%A8%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3)
 
 </details>
 
