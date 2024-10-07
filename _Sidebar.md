@@ -1,1 +1,3 @@
-[[KING OF TIME]]
+KING OF TIME
+
+[サイドバーの表記](WikiのページURL)
