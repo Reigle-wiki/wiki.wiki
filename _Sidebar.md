@@ -14,7 +14,7 @@
 <details><summary>労務</summary>
 
 - [健康診断](https://github.com/Reigle-wiki/wiki/wiki/%E5%8A%B4%E5%8B%99-%E5%81%A5%E5%BA%B7%E8%A8%BA%E6%96%AD)
-- [社宅]()
+- [社宅](https://github.com/Reigle-wiki/wiki/wiki/%E5%8A%B4%E5%8B%99-%E7%A4%BE%E5%AE%85)
 - [育児休暇](https://github.com/Reigle-wiki/wiki/wiki/%E5%8A%B4%E5%8B%99-%E8%82%B2%E5%85%90%E4%BC%91%E6%9A%87)
 
 </details>
