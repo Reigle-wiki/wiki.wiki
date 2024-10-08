@@ -21,19 +21,19 @@
 
 <details><summary>受発注管理</summary>
 
-- [注文書(発注書)]()
-- [請求書]()
+- [注文書(発注書)](https://github.com/Reigle-wiki/wiki/wiki/%E5%8F%97%E7%99%BA%E6%B3%A8%E7%AE%A1%E7%90%86-%E6%B3%A8%E6%96%87%E6%9B%B8%EF%BC%88%E7%99%BA%E6%B3%A8%E6%9B%B8%EF%BC%89)
+- [請求書](https://github.com/Reigle-wiki/wiki/wiki/%E5%8F%97%E7%99%BA%E6%B3%A8%E7%AE%A1%E7%90%86-%E8%AB%8B%E6%B1%82%E6%9B%B8)
 
 </details>
 
 <details><summary>年末調整</summary>
 
-- [QAまとめ]()
+- [QAまとめ](https://github.com/Reigle-wiki/wiki/wiki/%E5%B9%B4%E6%9C%AB%E8%AA%BF%E6%95%B4-QA%E3%81%BE%E3%81%A8%E3%82%81)
 
 </details>
 
 <details><summary>経費</summary>
 
-- [定期申請]()
+- [定期申請](https://github.com/Reigle-wiki/wiki/wiki/%E7%B5%8C%E8%B2%BB-%E5%AE%9A%E6%9C%9F%E7%94%B3%E8%AB%8B)
 
 </details>
